@@ -27,10 +27,6 @@
 
 ---
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=linkinsunil&layout=compact)](https://github.com/linkinsunil/github-readme-stats)
-
----
-
 <!-- ![GitHub labels](https://img.shields.io/github/labels/linkinsunil/linkinsunil/This%20Repo?color=%2384CC16) -->
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/linkinsunil/linkinsunil.github.io)
 ![GitHub last commit](https://img.shields.io/github/last-commit/linkinsunil/linkinsunil.github.io)
