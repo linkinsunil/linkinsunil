@@ -1,18 +1,4 @@
 # Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40px"> I'm Sunil Vishwakarma - aka [linkinsunil][linkedin] 
- 
-<!-- Social -->
-⚡ Quick connect with me 👇
-
-<kbd>[![Twitter Followers](https://img.shields.io/twitter/follow/sunil?color=1DA1F2&logo=twitter&style=flat)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2Flinkinsunil&screen_name=linkinsunil)</kbd>
-<kbd>[![Linkedin](https://img.shields.io/badge/-linknisunil-blue?style=flat&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/linkinsunil/)](https://www.linkedin.com/in/linkinsunil/)</kbd>
-<kbd>[![Instagram](https://img.shields.io/badge/-linkinsunil-purple?style=flat&logo=instagram&logoColor=white&link=https://instagram.com/linkinsunil/)](https://instagram.com/linkinsunil)</kbd>
-<kbd>[![Website](https://img.shields.io/badge/Portfolio%20Website-000000?style=flat&logo=About.me&logoColor=white)](https://linkinsunil.github.io)</kbd>
-<kbd>[![Discord](https://img.shields.io/discord/308323056592486420?logo=discord)](https://discord.gg/Z7ceAcgqTd)</kbd>
-<kbd>[![Gmail Badge](https://img.shields.io/badge/-sunilnet4@gmail.com-c14438?style=flat&logo=gmail&logoColor=white&link=mailto:sunilnet4@gmail.com)](mailto:sunilnet4@gmail.com)</kbd>
-<kbd>[![Telegram Badge](https://img.shields.io/badge/NotesBySunil-2CA5E0?style=flat&logo=telegram&logoColor=white&link=https://t.me/worldofcoders)](https://telegram.me/NotesBySunil)</kbd>
-<kbd>[![Hashnode](https://img.shields.io/badge/-linkinsunil%20blog-2962FF?logo=hashnode&logoColor=white)](https://linkinsunil.hashnode.dev/)</kbd>
-
-<br>
 
 <!-- Github Profile -->
 ⚡ Github Metrics 👇
