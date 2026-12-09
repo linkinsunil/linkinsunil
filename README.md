@@ -6,15 +6,7 @@
 ![GitHub followers](https://img.shields.io/github/followers/linkinsunil?style=social)
 ![GitHub User's stars](https://img.shields.io/github/stars/linkinsunil?affiliations=OWNER%2CCOLLABORATOR%2CORGANIZATION_MEMBER&style=social)
 
-## I'm a <Frontend-dev💻/> 
-
-<div align="top">
-  <img align="right" src="/src/assets/home_anime.gif" width="500" height="400" />
-</div>
-
 ---
-
-🔥 Languages and Tools:
 
 ![ReactJS](https://img.shields.io/badge/ReactJS-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
@@ -31,36 +23,6 @@
 
 ---
 
-### 🏆 Recent Certifications
-
-<!-- CERTIFICATION:START -->
-<kbd>[![RWD](https://img.shields.io/badge/FreeCodeCamp_Responsive_Web_Design-0A0A23?logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/certification/linkinsunil/responsive-web-design)</kbd>
-<kbd>[![JS](https://img.shields.io/badge/HackerRank_JavaScript-00EA64?logo=HackerRank&logoColor=white)](https://www.hackerrank.com/certificates/436f2139af9a)</kbd>
-<kbd>[![CSS](https://img.shields.io/badge/HackerRank_CSS-00EA64?logo=HackerRank&logoColor=white)](https://www.hackerrank.com/certificates/d270d9502b77)</kbd>
-
-<!-- CERTIFICATION:END -->
-
-<!-- ➡️ [more videos...](https://youtube.com/codestackr) -->
-
----
-
-### 📕 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- OOJS - Object Oriented JavaScript - Blog Series <kbd>[![Hashnode](https://img.shields.io/badge/-Hashnode-2962FF?logo=hashnode&logoColor=white)](https://linkinsunil.hashnode.dev/series/object-oriented-js-oojs)</kbd>
-- Developer Essentials You Can't Ignore - Blog Series <kbd>[![Hashnode](https://img.shields.io/badge/-Hashnode-2962FF?logo=hashnode&logoColor=white)](https://linkinsunil.hashnode.dev/series/developer-essentials)</kbd>
-
-<!-- <details open>
-    <summary>All Blogs</summary>
-    - ![Beginner Essentials - I : Important Git Commands](https://linkinsunil.hashnode.dev/beginner-essentials-i-important-git-commands)
-</details> -->
-
-<!-- BLOG-POST-LIST:END -->
-
-<!-- ➡️ [more blog posts...](https://codestackr.com) -->
-
----
-
 ![Sunil's GitHub stats](https://github-readme-stats.vercel.app/api?username=linkinsunil&hide=issues,contribs&show_icons=true&theme=radical)
 
 ---
@@ -72,10 +34,6 @@
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=linkinsunil&layout=compact)](https://github.com/linkinsunil/github-readme-stats)
 
 ---
-
-<!-- Universal Repo Footer -->
-
-*Made with* ❤ *by [Sunil Vishwakarma][linkedin]*
 
 <!-- ![GitHub labels](https://img.shields.io/github/labels/linkinsunil/linkinsunil/This%20Repo?color=%2384CC16) -->
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/linkinsunil/linkinsunil.github.io)
