@@ -26,11 +26,6 @@
   <img align="right" src="/src/assets/home_anime.gif" width="500" height="400" />
 </div>
 
-⚡ I'm a self taught developer
-- 🔜 Exploring JavaScript
-- 🚾 [Blog posts][blog] | [Tweets][twitter] & [Linkedin posts][linkedin] | [Discord community][discord] 
-- 🔂 2023 Goals: Continue to make resourceful content throughout the year and beyond
-
 ---
 
 🔥 Languages and Tools:
